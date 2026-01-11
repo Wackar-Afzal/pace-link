@@ -1,0 +1,1036 @@
+@import "tailwindcss";
+
+/*
+ * THEME USAGE:
+ * - Default: Light theme (Classic Tech Palette - Deep blues, crisp whites, clean grays)
+ * - Dark Theme: Apply to AI and Blockchain sections only using one of these classes:
+ *   - .theme-dark
+ *   - .section-dark
+ *   - data-theme="dark"
+ * 
+ * Example:
+ *   <section className="section-dark">AI Section</section>
+ *   <div data-theme="dark">Blockchain Section</div>
+ */
+
+:root {
+  /* Base Colors - Classic Tech Palette (IBM, Facebook style) */
+  /* Crisp White Background */
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+  
+  /* Primary Color - Deep Blue (Trust, Stability, Professional) */
+  /* Classic Tech Blue - Trustworthy and Professional */
+  --color-primary: #0066cc;
+  --color-primary-dark: #0052a3;
+  --color-primary-light: #3385d6;
+  --color-primary-lighter: #66a3e0;
+  
+  /* Secondary Color - Silver/Light Gray (Professional, Clean) */
+  /* Clean minimal gray for professional feel */
+  --color-secondary: #6b7280;
+  --color-secondary-dark: #4b5563;
+  --color-secondary-light: #9ca3af;
+  --color-secondary-lighter: #d1d5db;
+  
+  /* Accent Colors - Vibrant & Modern */
+  /* Green - Success, Growth, Freshness */
+  --color-success: #10b981;
+  --color-success-dark: #059669;
+  --color-success-light: #34d399;
+  
+  /* Orange - Energy, Attention, CTA */
+  --color-accent: #f97316;
+  --color-accent-dark: #ea580c;
+  --color-accent-light: #fb923c;
+  
+  /* Teal - Modern, Fresh Alternative */
+  --color-teal: #14b8a6;
+  --color-teal-dark: #0d9488;
+  --color-teal-light: #5eead4;
+  
+  /* Neutral Colors - Clean Grays */
+  --color-neutral: #6b7280;
+  --color-neutral-dark: #374151;
+  --color-neutral-darker: #1f2937;
+  --color-neutral-light: #9ca3af;
+  --color-neutral-lighter: #e5e7eb;
+  
+  /* Background Variants - Layered Neutrals */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --bg-tertiary: #f1f3f5;
+  --bg-accent: #e8f4f8;
+  
+  /* Button Colors - High Contrast for Actions */
+  /* Primary CTA - Blue (Trust) */
+  --btn-primary: #0066cc;
+  --btn-primary-hover: #0052a3;
+  --btn-primary-active: #003d7a;
+  
+  /* Secondary CTA - Orange (Energy, Attention) */
+  --btn-secondary: #f97316;
+  --btn-secondary-hover: #ea580c;
+  --btn-secondary-active: #c2410c;
+  
+  /* Success - Green (Positive Actions) */
+  --btn-success: #10b981;
+  --btn-success-hover: #059669;
+  --btn-success-active: #047857;
+  
+  /* Danger/Warning - Red (Urgency, Errors) */
+  --btn-danger: #ef4444;
+  --btn-danger-hover: #dc2626;
+  --btn-danger-active: #b91c1c;
+  
+  /* Gradient Colors - Modern Vibrancy */
+  --gradient-primary: linear-gradient(135deg, #0066cc 0%, #3385d6 100%);
+  --gradient-accent: linear-gradient(135deg, #f97316 0%, #fb923c 100%);
+  --gradient-success: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+  --gradient-modern: linear-gradient(135deg, #0066cc 0%, #14b8a6 100%);
+  
+  /* Typography - Font Sizes */
+  --font-xs: 0.75rem;      /* 12px */
+  --font-sm: 0.875rem;     /* 14px */
+  --font-base: 1rem;       /* 16px */
+  --font-lg: 1.125rem;     /* 18px */
+  --font-xl: 1.25rem;      /* 20px */
+  --font-2xl: 1.5rem;      /* 24px */
+  --font-3xl: 1.875rem;    /* 30px */
+  --font-4xl: 2.25rem;     /* 36px */
+  --font-5xl: 3rem;        /* 48px */
+  --font-6xl: 3.75rem;     /* 60px */
+  
+  /* Typography - Font Weights */
+  --font-thin: 100;
+  --font-light: 300;
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+  
+  /* Typography - Line Heights */
+  --leading-tight: 1.25;
+  --leading-snug: 1.375;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.625;
+  --leading-loose: 2;
+  
+  /* Typography - Letter Spacing */
+  --tracking-tighter: -0.05em;
+  --tracking-tight: -0.025em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.05em;
+  --tracking-widest: 0.1em;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  
+  /* Theme Colors */
+  --color-primary: var(--color-primary);
+  --color-secondary: var(--color-secondary);
+  --color-accent: var(--color-accent);
+  --color-success: var(--color-success);
+  --color-teal: var(--color-teal);
+  
+  /* Background Colors */
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-tertiary: var(--bg-tertiary);
+  --color-bg-accent: var(--bg-accent);
+}
+
+/* Dark Theme Class - For AI and Blockchain Sections Only */
+.theme-dark,
+.section-dark,
+[data-theme="dark"] {
+  /* Dark Mode Base - Deep Navy/Black (Premium Developer-Centric) */
+  --background: #020617;
+  --foreground: #f8fafc;
+  
+  /* Dark Mode Primary - Indigo (Trust & Tech) */
+  --color-primary: #6366f1;
+  --color-primary-dark: #4f46e5;
+  --color-primary-light: #818cf8;
+  --color-primary-lighter: #a5b4fc;
+  
+  /* Dark Mode Secondary - Light Gray for Readability */
+  --color-secondary: #94a3b8;
+  --color-secondary-dark: #64748b;
+  --color-secondary-light: #cbd5e1;
+  --color-secondary-lighter: #e2e8f0;
+  
+  /* Dark Mode Accents - Bright & Vibrant for Contrast */
+  /* Emerald for Success/Blockchain growth */
+  --color-success: #10b981;
+  --color-success-dark: #059669;
+  --color-success-light: #34d399;
+  
+  /* Orange for Energy/Attention */
+  --color-accent: #f97316;
+  --color-accent-dark: #ea580c;
+  --color-accent-light: #fb923c;
+  
+  /* Teal for Modern/Fresh */
+  --color-teal: #2dd4bf;
+  --color-teal-dark: #14b8a6;
+  --color-teal-light: #5eead4;
+  
+  /* Dark Mode Neutrals - Layered Grays */
+  --color-neutral: #94a3b8;
+  --color-neutral-dark: #64748b;
+  --color-neutral-darker: #475569;
+  --color-neutral-light: #cbd5e1;
+  --color-neutral-lighter: #e2e8f0;
+  
+  /* Dark Mode Backgrounds - Deep Blues & Grays */
+  --bg-primary: #020617;
+  --bg-secondary: #0f172a;
+  --bg-tertiary: #1e293b;
+  --bg-accent: #1e3a5f;
+  
+  /* Dark Mode Buttons - Brighter for Visibility */
+  --btn-primary: #6366f1;
+  --btn-primary-hover: #4f46e5;
+  --btn-primary-active: #4338ca;
+  
+  --btn-secondary: #f97316;
+  --btn-secondary-hover: #ea580c;
+  --btn-secondary-active: #c2410c;
+  
+  --btn-success: #10b981;
+  --btn-success-hover: #059669;
+  --btn-success-active: #047857;
+  
+  --btn-danger: #ef4444;
+  --btn-danger-hover: #dc2626;
+  --btn-danger-active: #b91c1c;
+  
+  /* Dark Mode Gradients - Vibrant & Electric */
+  --gradient-primary: linear-gradient(135deg, #6366f1 0%, #818cf8 100%);
+  --gradient-accent: linear-gradient(135deg, #f97316 0%, #fb923c 100%);
+  --gradient-success: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+  --gradient-modern: linear-gradient(135deg, #6366f1 0%, #2dd4bf 100%);
+}
+
+/* Apply dark theme to child elements when parent has theme-dark class */
+.theme-dark *,
+.section-dark *,
+[data-theme="dark"] * {
+  color: inherit;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Typography Classes */
+.typography-display {
+  font-size: var(--font-5xl);
+  font-weight: var(--font-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+}
+
+.typography-h1 {
+  font-size: var(--font-4xl);
+  font-weight: var(--font-bold);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+}
+
+.typography-h2 {
+  font-size: var(--font-3xl);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-tight);
+}
+
+.typography-h3 {
+  font-size: var(--font-2xl);
+  font-weight: var(--font-semibold);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-normal);
+}
+
+.typography-h4 {
+  font-size: var(--font-xl);
+  font-weight: var(--font-medium);
+  line-height: var(--leading-normal);
+  letter-spacing: var(--tracking-normal);
+}
+
+/* Heading Color Utilities - Reusable classes */
+.text-heading-primary {
+  color: var(--color-neutral-darker);
+}
+
+.text-heading-gradient-primary {
+  background: linear-gradient(90deg, var(--color-neutral-darker) 0%, var(--color-primary) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.text-heading-gradient-full {
+  background: linear-gradient(90deg, var(--color-neutral-darker) 0%, var(--color-primary) 50%, var(--color-teal) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.text-heading-gradient-brand {
+  background: linear-gradient(90deg, var(--color-primary) 0%, var(--color-teal) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.text-heading-white {
+  color: white;
+}
+
+.text-heading-gray {
+  color: var(--color-neutral-dark);
+}
+
+.typography-body {
+  font-size: var(--font-base);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-relaxed);
+  letter-spacing: var(--tracking-normal);
+}
+
+.typography-body-lg {
+  font-size: var(--font-lg);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-relaxed);
+  letter-spacing: var(--tracking-normal);
+}
+
+.typography-small {
+  font-size: var(--font-sm);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-normal);
+  letter-spacing: var(--tracking-normal);
+}
+
+.typography-caption {
+  font-size: var(--font-xs);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-normal);
+  letter-spacing: var(--tracking-wide);
+}
+
+/* Background Classes - Unified */
+.bg-variant-primary,
+.bg-section-primary {
+  background-color: var(--bg-primary);
+}
+
+.bg-variant-secondary,
+.bg-section-secondary {
+  background-color: var(--bg-secondary);
+}
+
+.bg-variant-tertiary {
+  background-color: var(--bg-tertiary);
+}
+
+.bg-variant-accent {
+  background-color: var(--bg-accent);
+}
+
+.bg-section-dark {
+  background-color: var(--color-primary-dark);
+}
+
+.bg-section-gradient-light {
+  background: linear-gradient(to bottom, var(--bg-secondary), var(--bg-primary));
+}
+
+.bg-section-gradient-dark {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark), var(--color-teal));
+}
+
+/* Button Classes - Animated Style */
+.btn-primary,
+.btn-secondary,
+.btn-success,
+.btn-danger,
+.btn-white {
+  all: unset;
+  min-width: 100px;
+  height: auto;
+  font-size: var(--font-base);
+  background: transparent;
+  border: none;
+  position: relative;
+  color: #f0f0f0;
+  cursor: pointer;
+  z-index: 1;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  font-weight: var(--font-medium);
+}
+
+.btn-primary::after,
+.btn-primary::before,
+.btn-secondary::after,
+.btn-secondary::before,
+.btn-success::after,
+.btn-success::before,
+.btn-danger::after,
+.btn-danger::before,
+.btn-white::after,
+.btn-white::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  z-index: -99999;
+  transition: all .4s;
+}
+
+/* Primary Button */
+.btn-primary::before {
+  transform: translate(0%, 0%);
+  width: 100%;
+  height: 100%;
+  background: var(--btn-primary);
+  border-radius: 10px;
+}
+
+.btn-primary::after {
+  transform: translate(10px, 10px);
+  width: 35px;
+  height: 35px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border-radius: 50px;
+}
+
+.btn-primary:hover::before {
+  transform: translate(5%, 20%);
+  width: 110%;
+  height: 110%;
+  background: var(--btn-primary-hover);
+}
+
+.btn-primary:hover::after {
+  border-radius: 10px;
+  transform: translate(0, 0);
+  width: 100%;
+  height: 100%;
+}
+
+.btn-primary:active::after {
+  transition: 0s;
+  transform: translate(0, 5%);
+}
+
+/* Secondary Button */
+.btn-secondary::before {
+  transform: translate(0%, 0%);
+  width: 100%;
+  height: 100%;
+  background: var(--btn-secondary);
+  border-radius: 10px;
+}
+
+.btn-secondary::after {
+  transform: translate(10px, 10px);
+  width: 35px;
+  height: 35px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border-radius: 50px;
+}
+
+.btn-secondary:hover::before {
+  transform: translate(5%, 20%);
+  width: 110%;
+  height: 110%;
+  background: var(--btn-secondary-hover);
+}
+
+.btn-secondary:hover::after {
+  border-radius: 10px;
+  transform: translate(0, 0);
+  width: 100%;
+  height: 100%;
+}
+
+.btn-secondary:active::after {
+  transition: 0s;
+  transform: translate(0, 5%);
+}
+
+/* Success Button */
+.btn-success::before {
+  transform: translate(0%, 0%);
+  width: 100%;
+  height: 100%;
+  background: var(--btn-success);
+  border-radius: 10px;
+}
+
+.btn-success::after {
+  transform: translate(10px, 10px);
+  width: 35px;
+  height: 35px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border-radius: 50px;
+}
+
+.btn-success:hover::before {
+  transform: translate(5%, 20%);
+  width: 110%;
+  height: 110%;
+  background: var(--btn-success-hover);
+}
+
+.btn-success:hover::after {
+  border-radius: 10px;
+  transform: translate(0, 0);
+  width: 100%;
+  height: 100%;
+}
+
+.btn-success:active::after {
+  transition: 0s;
+  transform: translate(0, 5%);
+}
+
+/* Danger Button */
+.btn-danger::before {
+  transform: translate(0%, 0%);
+  width: 100%;
+  height: 100%;
+  background: var(--btn-danger);
+  border-radius: 10px;
+}
+
+.btn-danger::after {
+  transform: translate(10px, 10px);
+  width: 35px;
+  height: 35px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border-radius: 50px;
+}
+
+.btn-danger:hover::before {
+  transform: translate(5%, 20%);
+  width: 110%;
+  height: 110%;
+  background: var(--btn-danger-hover);
+}
+
+.btn-danger:hover::after {
+  border-radius: 10px;
+  transform: translate(0, 0);
+  width: 100%;
+  height: 100%;
+}
+
+.btn-danger:active::after {
+  transition: 0s;
+  transform: translate(0, 5%);
+}
+
+/* White Button */
+.btn-white {
+  color: #0066cc;
+}
+
+.btn-white::before {
+  transform: translate(0%, 0%);
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+.btn-white::after {
+  transform: translate(10px, 10px);
+  width: 35px;
+  height: 35px;
+  background: rgba(0, 102, 204, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border-radius: 50px;
+}
+
+.btn-white:hover::before {
+  transform: translate(5%, 20%);
+  width: 110%;
+  height: 110%;
+  background: #f3f4f6;
+}
+
+.btn-white:hover::after {
+  border-radius: 10px;
+  transform: translate(0, 0);
+  width: 100%;
+  height: 100%;
+}
+
+.btn-white:active::after {
+  transition: 0s;
+  transform: translate(0, 5%);
+}
+
+/* Gradient Utility Classes */
+.gradient-primary {
+  background: var(--gradient-primary);
+}
+
+/* Color Utility Classes */
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-primary-light {
+  color: var(--color-primary-light);
+}
+
+.gradient-accent {
+  background: var(--gradient-accent);
+}
+
+.gradient-success {
+  background: var(--gradient-success);
+}
+
+.gradient-modern {
+  background: var(--gradient-modern);
+}
+
+/* Text Gradient Classes */
+.text-gradient-primary {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-accent {
+  background: var(--gradient-accent);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-modern {
+  background: var(--gradient-modern);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Dark Theme Section Styling - For AI and Blockchain */
+.theme-dark,
+.section-dark,
+[data-theme="dark"] {
+  background-color: var(--bg-primary);
+  color: var(--foreground);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Grid Background Pattern - Blueprint/Development vibe for dark sections */
+.theme-dark::before,
+.section-dark::before,
+[data-theme="dark"]::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    linear-gradient(rgba(99, 102, 241, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(99, 102, 241, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Gradient Orbs - Background depth for dark sections */
+.theme-dark::after,
+.section-dark::after,
+[data-theme="dark"]::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: 0;
+  animation: float 20s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-50px, -50px) scale(1.1); }
+}
+
+/* Ensure content in dark sections is above background effects */
+.theme-dark > *,
+.section-dark > *,
+[data-theme="dark"] > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Glassmorphism for cards in dark sections */
+.theme-dark .glass-card,
+.section-dark .glass-card,
+[data-theme="dark"] .glass-card {
+  background: rgba(15, 23, 42, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+}
+
+/* Premium button glow effect for dark sections */
+.theme-dark .btn-primary,
+.section-dark .btn-primary,
+[data-theme="dark"] .btn-primary {
+  box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.2);
+}
+
+.theme-dark .btn-primary:hover,
+.section-dark .btn-primary:hover,
+[data-theme="dark"] .btn-primary:hover {
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.4);
+}
+
+.theme-dark .btn-success,
+.section-dark .btn-success,
+[data-theme="dark"] .btn-success {
+  box-shadow: 0 4px 14px 0 rgba(16, 185, 129, 0.2);
+}
+
+.theme-dark .btn-success:hover,
+.section-dark .btn-success:hover,
+[data-theme="dark"] .btn-success:hover {
+  box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+}
+
+/* Blinking Animation for Play Button */
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.1);
+  }
+}
+
+.play-button-blink {
+  animation: blink 2s ease-in-out infinite;
+}
+
+/* Consistent Section Spacing */
+section {
+  padding-top: 5rem; /* py-20 equivalent */
+  padding-bottom: 5rem; /* py-20 equivalent */
+}
+
+/* Consistent Container Padding */
+.max-w-7xl {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .max-w-7xl {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .max-w-7xl {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+/* Consistent Section Heading Styles */
+.section-heading {
+  margin-bottom: 3rem; /* mb-12 equivalent */
+}
+
+.section-caption {
+  display: block;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+
+/* Consistent Text Colors */
+.text-gray-700 {
+  color: var(--color-neutral-dark);
+}
+
+.text-gray-600 {
+  color: var(--color-neutral);
+}
+
+/* Futuristic Design Elements */
+
+/* Glassmorphism Cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(0, 102, 204, 0.1);
+}
+
+
+.glass-card-dark {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Futuristic Glow Effects */
+.glow-primary {
+  box-shadow: 0 0 20px rgba(0, 102, 204, 0.3), 0 0 40px rgba(0, 102, 204, 0.1);
+}
+
+.glow-primary-hover:hover {
+  box-shadow: 0 0 30px rgba(0, 102, 204, 0.5), 0 0 60px rgba(0, 102, 204, 0.2);
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+
+/* Modern Gradient Borders */
+.gradient-border {
+  position: relative;
+  background: white;
+  border-radius: 12px;
+}
+
+.gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  padding: 2px;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-teal));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+}
+
+/* Floating Animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.float-animation {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Smooth Fade In */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* Hover Lift Effect */
+.hover-lift {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Modern Card Styles */
+.modern-card {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid rgba(0, 102, 204, 0.1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  position: relative;
+}
+
+.modern-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-teal));
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.modern-card:hover::before {
+  transform: scaleX(1);
+}
+
+.modern-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 102, 204, 0.15);
+  border-color: rgba(0, 102, 204, 0.2);
+}
+
+/* Futuristic Background Patterns */
+.futuristic-bg {
+  position: relative;
+  overflow: hidden;
+}
+
+.futuristic-bg::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(0, 102, 204, 0.08) 0%, transparent 70%);
+  border-radius: 50%;
+  filter: blur(60px);
+  animation: float 20s ease-in-out infinite;
+}
+
+.futuristic-bg::after {
+  content: '';
+  position: absolute;
+  bottom: -30%;
+  left: -10%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(20, 184, 166, 0.06) 0%, transparent 70%);
+  border-radius: 50%;
+  filter: blur(60px);
+  animation: float 15s ease-in-out infinite reverse;
+}
+
+/* Grid Pattern Overlay */
+.grid-pattern {
+  position: relative;
+}
+
+.grid-pattern::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(0, 102, 204, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 102, 204, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Unified Background Classes */
+.bg-section-primary {
+  background: var(--bg-primary);
+}
+
+.bg-section-secondary {
+  background: var(--bg-secondary);
+}
+
+.bg-section-dark {
+  background: var(--color-primary-dark);
+}
+
+.bg-section-gradient-light {
+  background: linear-gradient(to bottom, var(--bg-secondary), var(--bg-primary));
+}
+
+.bg-section-gradient-dark {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark), var(--color-teal));
+}
+
+/* Section Transitions */
+section {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Modern Input Styles */
+.modern-input {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 102, 204, 0.2);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  transition: all 0.3s ease;
+}
+
+.modern-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.1);
+  background: white;
+}
