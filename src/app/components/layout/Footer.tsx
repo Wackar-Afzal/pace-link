@@ -62,9 +62,9 @@ export default function Footer() {
               </h2>
                  <div className='flex gap-4 mb-6 flex-wrap'>
             <img src="./DAT LOGO.png" alt="Logo dat" className="h-8" />
-            <img src="./KOF LOGO.jpg" alt="Logo dat" className="h-8" />
-            <img src="./TQL LOGO.jpg" alt="Logo dat" className="h-8" />
-            <img src="./SCHNIDER LOGO.jpg" alt="Logo dat" className="h-8" />
+            <img src="./KOF LOGO.jpg" alt="Logo kof" className="h-8" />
+            <img src="./TQL logo.jpg" alt="Logo tql" className="h-8" />
+            <img src="./SCHNIDER LOGO.jpg" alt="Logo schin" className="h-8" />
           </div>
             </div>
           
