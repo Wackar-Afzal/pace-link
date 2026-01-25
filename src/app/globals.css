@@ -232,6 +232,7 @@ body {
   font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
 }
 
+
 /* Typography Classes */
 .typography-display {
   font-size: var(--font-5xl);

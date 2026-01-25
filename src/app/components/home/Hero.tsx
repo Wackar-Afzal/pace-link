@@ -1,13 +1,16 @@
 'use client';
 
 import { useState, useRef } from 'react';
+import { motion } from 'framer-motion';
+import content from '@/data/content.json';
+import { fadeInUp, fadeInDown, containerVariants, itemVariants } from '@/app/utils/animations';
 
 export default function Hero() {
   const [videoLoaded, setVideoLoaded] = useState(false);
   const videoRef = useRef<HTMLVideoElement>(null);
 
   // Using local video from public folder
-  const videoUrl = "/hero.mp4";
+  const videoUrl = content.hero.video;
 
   return (
     <section className="relative h-screen flex items-center justify-center overflow-hidden" style={{ height: '100vh' }}>
@@ -36,34 +39,39 @@ export default function Hero() {
       </div>
 
       {/* Content - Centered accounting for fixed header at top */}
-      <div className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" style={{ height: '100vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', paddingTop: '5.5rem', boxSizing: 'border-box' }}>
+      <motion.div className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" style={{ height: '100vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', paddingTop: '5.5rem', boxSizing: 'border-box' }} variants={containerVariants} initial="hidden" whileInView="visible" viewport={{ once: true }}>
         <div className="max-w-4xl w-full text-center">
           {/* Main Headline */}
-          <h1 className="typography-h1 text-heading-white mb-8 drop-shadow-2xl uppercase">
-            YOUR VIRTUAL<br />DRIVING ASSISTANT
-          </h1>
+          <motion.h1 className="typography-h1 text-heading-white mb-8 drop-shadow-2xl uppercase" variants={itemVariants}>
+            {content.hero.title.split('\n').map((line, i) => (
+              <span key={i}>
+                {line}
+                {i < content.hero.title.split('\n').length - 1 && <br />}
+              </span>
+            ))}
+          </motion.h1>
 
           {/* Descriptive Paragraph in quotes */}
-          <p className="typography-body-lg text-heading-white mb-8 max-w-3xl mx-auto drop-shadow-lg italic">
-            "We specialize in best communication, comprehensive dispatching services designed to maximize fleet uptime, ensuring your vehicles remain operational and deliver efficient, reliable service to our valued customers."
-          </p>
+          <motion.p className="typography-body-lg text-heading-white mb-8 max-w-3xl mx-auto drop-shadow-lg italic" variants={itemVariants}>
+            "{content.hero.subtitle}"
+          </motion.p>
 
           {/* Tagline - styled like reference */}
-          <p className="typography-h2 text-heading-white mb-12 drop-shadow-lg italic">
-            Time is money, we save you both
-          </p>
+          <motion.p className="typography-h2 text-heading-white mb-12 drop-shadow-lg italic" variants={itemVariants}>
+            {content.hero.tagline}
+          </motion.p>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center">
-            <button className="btn-primary uppercase">
-              GET A QUOTE
-            </button>
-            <button className="btn-secondary uppercase">
-              EXPLORE OUR SERVICES
-            </button>
-          </div>
+          <motion.div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center" variants={itemVariants}>
+            <a href={content.hero.cta_primary_href} className="btn-primary uppercase">
+              {content.hero.cta_primary}
+            </a>
+            <a href={content.hero.cta_secondary_href} className="btn-secondary uppercase">
+              {content.hero.cta_secondary}
+            </a>
+          </motion.div>
         </div>
-      </div>
+      </motion.div>
 
     </section>
   );

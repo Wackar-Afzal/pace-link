@@ -1,71 +1,70 @@
 'use client';
 
+import { motion } from 'framer-motion';
 import { Shield, Users, TrendingUp } from 'lucide-react';
 import SectionHeader from '../shared/SectionHeader';
+import content from '@/data/content.json';
+import { fadeInUp, containerVariants, itemVariants } from '@/app/utils/animations';
+
+// Icon map
+const iconMap: { [key: string]: React.ReactNode } = {
+  Shield: <Shield size={24} />,
+  Users: <Users size={24} />,
+  TrendingUp: <TrendingUp size={24} />
+};
 
 export default function MCPartnership() {
-  const features = [
-    {
-      icon: <Shield size={24} />,
-      title: "Structured Environment",
-      description: "Professional setting for stability and growth"
-    },
-    {
-      icon: <Users size={24} />,
-      title: "Operational Support",
-      description: "Dispatch coordination and comprehensive assistance"
-    },
-    {
-      icon: <TrendingUp size={24} />,
-      title: "Long-term Success",
-      description: "Focus on compliance and sustainable growth"
-    }
-  ];
+  const features = content.mcPartnership.features.map(feature => ({
+    ...feature,
+    icon: iconMap[feature.icon] || <Shield size={24} />
+  }));
 
   return (
     <section id="mc-leasing" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
-        <div className="mb-12">
-          <SectionHeader label="START EARNING NOW" />
+        <motion.div className="mb-12" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={containerVariants}>
+          <SectionHeader label={content.mcPartnership.label} />
 
-          <h2 className="typography-h1 text-heading-primary mb-6">
-            A Better MC Partnership for Owner-Operators
-          </h2>
-        </div>
+          <motion.h2 className="typography-h1 text-heading-primary mb-6" variants={itemVariants}>
+            {content.mcPartnership.title}
+          </motion.h2>
+        </motion.div>
 
         {/* Main Content */}
-        <div className="mb-12 max-w-4xl">
+        <motion.div className="mb-12 max-w-4xl" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={itemVariants}>
           <div className="typography-body-lg text-gray-700 space-y-4">
-            <p>
-              We provide more than just an MC—we provide a structured, professional environment for owner-operators who want stability and growth.
-            </p>
-            <p>
-              Our lease-on program includes dispatch coordination, operational support, and a carrier focused on compliance and long-term success. We carefully work with drivers who value professionalism and consistency.
-            </p>
+            {typeof content.mcPartnership.description === 'string' ? (
+              <p>{content.mcPartnership.description}</p>
+            ) : (
+              content.mcPartnership.description.map((para, index) => (
+                <p key={index}>{para}</p>
+              ))
+            )}
           </div>
-        </div>
+        </motion.div>
 
         {/* Feature Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <motion.div className="grid grid-cols-1 md:grid-cols-3 gap-6" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={containerVariants}>
           {features.map((feature, index) => (
-            <div
+            <motion.div
               key={index}
               className="p-6 border border-gray-200 rounded-lg hover:border-primary/50 hover:shadow-lg transition-all duration-300 bg-white"
+              variants={itemVariants}
             >
-              <div className="mb-4 inline-flex p-3 rounded-lg bg-gray-50 text-primary">
+              <motion.div className="mb-4 inline-flex p-3 rounded-lg bg-gray-50 text-primary" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
                 {feature.icon}
-              </div>
+              </motion.div>
               
-              <h3 className="typography-h4 text-heading-primary mb-3">
+              <motion.h3 className="typography-h4 text-heading-primary mb-3" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
                 {feature.title}
-              </h3>
-              <p className="typography-body text-gray-600">
+              </motion.h3>
+              <motion.p className="typography-body text-gray-600" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
                 {feature.description}
-              </p>
-            </div>
+              </motion.p>
+            </motion.div>
           ))}
-        </div>
+        </motion.div>
       </div>
     </section>
   );

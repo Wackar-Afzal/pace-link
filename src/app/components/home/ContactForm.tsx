@@ -1,8 +1,11 @@
 'use client';
 
 import { useState } from 'react';
+import { motion } from 'framer-motion';
 import { Upload } from 'lucide-react';
 import SectionHeader from '../shared/SectionHeader';
+import content from '@/data/content.json';
+import { fadeInUp, fadeInLeft, fadeInRight, containerVariants, itemVariants } from '@/app/utils/animations';
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
@@ -38,42 +41,43 @@ export default function ContactForm() {
   };
 
   return (
-    <section className="py-20 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <SectionHeader label="COUNT ON US" />
+    <section id="contact" className="py-20 bg-white overflow-hidden">
+      <div className="max-w-7xl mx-auto px-0 md:px-6 lg:px-8">
+      <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={containerVariants}>
+        <SectionHeader label={content.contact.label} />
 
         <div className="flex flex-col lg:flex-row justify-start items-start gap-8 lg:gap-16">
 
               {/* Left Column - Content */}
-              <div className="flex flex-col justify-start items-start w-full lg:w-1/2">
+              <motion.div className="flex flex-col justify-start items-start w-full lg:w-1/2" variants={fadeInLeft} initial="hidden" whileInView="visible" viewport={{ once: true }}>
                 {/* Label */}
 
                 {/* Main Headline */}
-            <h2 className="typography-h1 text-heading-primary mb-6">
-              UPLOAD YOUR DOCUMENTS
-            </h2>
+            <motion.h2 className="typography-h1 text-heading-primary mb-6" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
+              {content.contact.headline}
+            </motion.h2>
 
             {/* Description */}
-            <p className="typography-body-lg text-gray-600 mb-6 italic">
-              "Let us elevate your growth with our expert dispatch services."
-            </p>
+            <motion.p className="typography-body-lg text-gray-600 mb-6 italic" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
+              "{content.contact.description}"
+            </motion.p>
 
             {/* Additional Questions */}
-            <div className="typography-body text-gray-700 mb-8 space-y-4">
-              <p>Do want a customized dispatch tailored to your way work? Do you want to outsource your dispatch and focus more on strategic activities? Is it important to you to increase your gross revenue and reduce your dispatch cost?</p>
-            </div>
+            <motion.div className="typography-body text-gray-700 mb-8 space-y-4" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
+              <p>{content.contact.questions}</p>
+            </motion.div>
 
             {/* CTA Text */}
-            <p className="typography-body-lg text-heading-primary font-bold">
-              Fill in the form NOW!
-            </p>
-          </div>
+            <motion.p className="typography-body-lg text-heading-primary font-bold" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
+              {content.contact.cta_text}
+            </motion.p>
+          </motion.div>
 
           {/* Right Column - Contact Form */}
-          <div className="flex items-start w-full lg:w-1/2">
-            <form className="w-full space-y-6" onSubmit={(e) => e.preventDefault()}>
+          <motion.div className="flex items-start w-full lg:w-1/2" variants={fadeInRight} initial="hidden" whileInView="visible" viewport={{ once: true }}>
+            <motion.form className="w-full space-y-6" onSubmit={(e) => e.preventDefault()} variants={containerVariants} initial="hidden" whileInView="visible" viewport={{ once: true }}>
               {/* Name Field */}
-              <div>
+              <motion.div variants={itemVariants}>
                 <label htmlFor="name" className="block typography-small text-heading-primary mb-2">
                   Your name
                 </label>
@@ -86,10 +90,10 @@ export default function ContactForm() {
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary typography-body"
                   required
                 />
-              </div>
+              </motion.div>
 
               {/* Email Field */}
-              <div>
+              <motion.div variants={itemVariants}>
                 <label htmlFor="email" className="block typography-small text-heading-primary mb-2">
                   Your email
                 </label>
@@ -102,10 +106,10 @@ export default function ContactForm() {
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary typography-body"
                   required
                 />
-              </div>
+              </motion.div>
 
               {/* Phone Field */}
-              <div>
+              <motion.div variants={itemVariants}>
                 <label htmlFor="phone" className="block typography-small text-heading-primary mb-2">
                   Phone (optional)
                 </label>
@@ -117,10 +121,10 @@ export default function ContactForm() {
                   onChange={handleInputChange}
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary typography-body"
                 />
-              </div>
+              </motion.div>
 
               {/* Message Field */}
-              <div>
+              <motion.div variants={itemVariants}>
                 <label htmlFor="message" className="block typography-small text-heading-primary mb-2">
                   Your message (optional)
                 </label>
@@ -132,10 +136,10 @@ export default function ContactForm() {
                   rows={4}
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary typography-body resize-y"
                 ></textarea>
-              </div>
+              </motion.div>
 
               {/* File Upload Field */}
-              <div>
+              <motion.div variants={itemVariants}>
                 <label htmlFor="files" className="block typography-small text-heading-primary mb-2">
                   Upload Documents
                 </label>
@@ -176,10 +180,10 @@ export default function ContactForm() {
                     ))}
                   </div>
                 )}
-              </div>
+              </motion.div>
 
               {/* Checkbox */}
-              <div className="flex items-start gap-3">
+              <motion.div className="flex items-start gap-3" variants={itemVariants}>
                 <input
                   type="checkbox"
                   id="agreeToTerms"
@@ -192,19 +196,23 @@ export default function ContactForm() {
                 <label htmlFor="agreeToTerms" className="typography-small text-gray-700 flex-1">
                   I agree to have a sales person reach me via SMS, email and call regarding dispatch services.
                 </label>
-              </div>
+              </motion.div>
 
               {/* Submit Button */}
-              <button
+              <motion.button
                 type="submit"
                 className="btn-primary w-full uppercase"
+                variants={itemVariants}
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
               >
                 SUBMIT
-              </button>
-            </form>
-          </div>
+              </motion.button>
+            </motion.form>
+          </motion.div>
         </div>
-      </div>
+      </motion.div>
+    </div>
     </section>
   );
 }

@@ -1,7 +1,20 @@
 'use client';
 
+import { motion } from 'framer-motion';
 import { Globe, Smartphone, Cloud, BarChart3, Server, Shield } from 'lucide-react';
 import SectionHeader from '../shared/SectionHeader';
+import content from '@/data/content.json';
+import { fadeInUp, containerVariants, itemVariants } from '@/app/utils/animations';
+
+// Map icon names to components
+const iconMap: { [key: string]: React.ReactNode } = {
+  Globe: <Globe size={24} />,
+  Smartphone: <Smartphone size={24} />,
+  Cloud: <Cloud size={24} />,
+  BarChart3: <BarChart3 size={24} />,
+  Server: <Server size={24} />,
+  Shield: <Shield size={24} />
+};
 
 interface CategoryCardProps {
   icon: React.ReactNode;
@@ -11,132 +24,67 @@ interface CategoryCardProps {
 
 const CategoryCard = ({ icon, title, services }: CategoryCardProps) => {
   return (
-    <div className="p-6 border border-gray-200 rounded-lg hover:border-primary/50 hover:shadow-lg transition-all duration-300 bg-white h-full">
+    <motion.div className="p-6 border border-gray-200 rounded-lg hover:border-primary/50 hover:shadow-lg transition-all duration-300 bg-white h-full" variants={itemVariants} initial="hidden" whileInView="visible" viewport={{ once: true }}>
       {/* Icon */}
-      <div className="mb-6 inline-flex p-3 rounded-lg bg-gray-50 text-primary">
+      <motion.div className="mb-6 inline-flex p-3 rounded-lg bg-gray-50 text-primary" initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
         {icon}
-      </div>
+      </motion.div>
 
       {/* Title */}
-      <h3 className="typography-h3 text-heading-primary mb-6">
+      <motion.h3 className="typography-h3 text-heading-primary mb-6" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
         {title}
-      </h3>
+      </motion.h3>
 
       {/* Services List */}
-      <ul className="space-y-3">
+      <motion.ul className="space-y-3" initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ duration: 0.6, delay: 0.2 }}>
         {services.map((service, index) => (
-          <li
+          <motion.li
             key={index}
             className="flex items-start gap-3 typography-body text-gray-600"
+            initial={{ opacity: 0, x: -10 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: index * 0.1 }}
           >
             <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0"></span>
             <span>{service}</span>
-          </li>
+          </motion.li>
         ))}
-      </ul>
-    </div>
+      </motion.ul>
+    </motion.div>
   );
 };
 
 export default function ITServices() {
-  const categories = [
-    {
-      icon: <Globe size={24} />,
-      title: "Web Development",
-      services: [
-        "Custom website design & development",
-        "Business websites for any industry",
-        "Mobile-friendly & responsive layouts",
-        "Performance optimization & clean structure",
-        "Basic SEO-ready setup",
-        "Ongoing maintenance & updates"
-      ]
-    },
-    {
-      icon: <Smartphone size={24} />,
-      title: "Mobile App Development",
-      services: [
-        "iOS & Android app development",
-        "Cross-platform mobile solutions",
-        "App design & user experience",
-        "App store optimization",
-        "Push notifications & analytics",
-        "Regular updates & maintenance"
-      ]
-    },
-    {
-      icon: <Cloud size={24} />,
-      title: "Cloud Services",
-      services: [
-        "Business email & domain setup",
-        "Cloud infrastructure & hosting",
-        "Cloud tools & workflow systems",
-        "Data backup & disaster recovery",
-        "Scalable cloud solutions",
-        "Security & compliance management"
-      ]
-    },
-    {
-      icon: <BarChart3 size={24} />,
-      title: "Data Analytics",
-      services: [
-        "Business intelligence & reporting",
-        "Data visualization dashboards",
-        "Predictive analytics solutions",
-        "Data organization & management",
-        "Performance metrics tracking",
-        "Custom analytics solutions"
-      ]
-    },
-    {
-      icon: <Server size={24} />,
-      title: "Infrastructure & Support",
-      services: [
-        "Internal system support & troubleshooting",
-        "Network setup & management",
-        "Server configuration & maintenance",
-        "Security best practices implementation",
-        "24/7 technical support",
-        "System monitoring & optimization"
-      ]
-    },
-    {
-      icon: <Shield size={24} />,
-      title: "Security & Compliance",
-      services: [
-        "Data organization & security best practices",
-        "SSL certificates & encryption",
-        "Security audits & assessments",
-        "Compliance management (GDPR, HIPAA, etc.)",
-        "Firewall & threat protection",
-        "Security training & documentation"
-      ]
-    }
-  ];
+  const categories = content.itServices.categories.map(cat => ({
+    ...cat,
+    icon: iconMap[cat.icon] || <Globe size={24} />
+  }));
 
   return (
     <section id="it-services" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
-        <div className="mb-12">
-          <SectionHeader label="IT & DIGITAL SOLUTIONS" />
+        <motion.div className="mb-12" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={containerVariants}>
+          <SectionHeader label={content.itServices.label} />
 
-          <h2 className="typography-h1 text-heading-primary mb-6">
-            IT & Digital Solutions for Modern Businesses
-          </h2>
+          <motion.h2 className="typography-h1 text-heading-primary mb-6" variants={itemVariants}>
+            {content.itServices.title}
+          </motion.h2>
 
-          <div className="max-w-3xl typography-body-lg text-gray-700 space-y-4">
-            <p>
-              We provide professional IT and digital services to businesses of all types, from startups to established companies. Our solutions are designed to improve efficiency, strengthen digital presence, and support day-to-day operations through reliable and scalable technology.
-            </p>
-            <p>
-              Our services are industry-agnostic and tailored to each client's needs, whether the goal is to build a strong online presence, improve internal systems, or maintain dependable technical infrastructure.
-            </p>
-          </div>
-        </div>
+          <motion.div className="max-w-3xl typography-body-lg text-gray-700 space-y-4" variants={itemVariants}>
+            {typeof content.itServices.description === 'string' ? (
+              <p>{content.itServices.description}</p>
+            ) : (
+              content.itServices.description.map((para, index) => (
+                <p key={index}>{para}</p>
+              ))
+            )}
+          </motion.div>
+        </motion.div>
 
         {/* Category Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+        <motion.div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={containerVariants}>
           {categories.map((category, index) => (
             <CategoryCard
               key={index}
@@ -145,19 +93,19 @@ export default function ITServices() {
               services={category.services}
             />
           ))}
-        </div>
+        </motion.div>
 
         {/* Bottom CTA */}
-        <div className="text-center flex justify-center w-full ">
-          <div className="p-8 bg-gray-50 border border-gray-200 rounded-lg  !w-full max-w-2xl flex flex-col justify-center items-center ">
-            <p className="typography-body-lg text-gray-700 mb-6">
-              Ready to transform your business with cutting-edge technology?
-            </p>
-            <button className="btn-primary">
-              Get Started Today
-            </button>
-          </div>
-        </div>
+        <motion.div className="text-center flex justify-center w-full " initial="hidden" whileInView="visible" viewport={{ once: true }} variants={itemVariants}>
+          <motion.div className="p-8 bg-gray-50 border border-gray-200 rounded-lg  !w-full max-w-2xl flex flex-col justify-center items-center " variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
+            <motion.p className="typography-body-lg text-gray-700 mb-6" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
+              {content.itServices.cta_text}
+            </motion.p>
+            <motion.a href={content.itServices.cta_button_href} className="btn-primary" whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+              {content.itServices.cta_button}
+            </motion.a>
+          </motion.div>
+        </motion.div>
       </div>
     </section>
   );

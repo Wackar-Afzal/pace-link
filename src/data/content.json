@@ -1,0 +1,407 @@
+{
+  "header": {
+    "logo": "/pacelogono.png",
+    "nav": [
+      { "label": "Home", "href": "#" },
+      { "label": "IT Services", "href": "#it-services" },
+      { "label": "About", "href": "#about" },
+      { "label": "Contact", "href": "#contact" },
+      { "label": "MC Leasing", "href": "#mc-leasing" },
+      { "label": "Referral Program", "href": "#referral-plan" }
+
+    ]
+  },
+  "hero": {
+    "title": "YOUR VIRTUAL\nDRIVING ASSISTANT",
+    "subtitle": "We specialize in best communication, comprehensive dispatching services designed to maximize fleet uptime, ensuring your vehicles remain operational and deliver efficient, reliable service to our valued customers.",
+    "tagline": "Time is money, we save you both",
+    "cta_primary": "GET A QUOTE",
+    "cta_primary_href": "#contact",
+    "cta_secondary": "EXPLORE OUR SERVICES",
+    "cta_secondary_href": "#services",
+    "video": "/hero.mp4"
+  },
+  "services": [
+    {
+      "title": "FLATBED / STEP DECK",
+      "image": "https://houseofdispatch.com/wp-content/uploads/2022/07/House-of-dispatch-flatbed-stepdeck-384x288.jpg"
+    },
+    {
+      "title": "DRY VAN",
+      "image": "https://houseofdispatch.com/wp-content/uploads/2018/07/service3.jpg"
+    },
+    {
+      "title": "REEFER",
+      "image": "https://houseofdispatch.com/wp-content/uploads/2022/07/House-of-dispatch-flatbed-stepdeck-384x288.jpg"
+    },
+    {
+      "title": "HOTSHOT/BOX TRUCK",
+      "image": "https://i.pinimg.com/736x/08/c7/18/08c718ce6a6ed3fa2d15429024c627d0.jpg"
+    }
+  ],
+  "features": [
+    {
+      "number": 1,
+      "title": "NO CONTRACT NEEDED",
+      "description": "Start working with us immediately without any long-term commitments. We believe in earning your trust through our service quality, not binding contracts.",
+      "icon": "FileCheck"
+    },
+    {
+      "number": 2,
+      "title": "3 DAY FREE TRIAL",
+      "description": "Experience our premium dispatch services risk-free for 3 full days. See the difference our expertise makes before making any commitment.",
+      "icon": "Clock"
+    },
+    {
+      "number": 3,
+      "title": "QUALITY COMMUNICATION",
+      "description": "Our dispatchers maintain clear, professional, and timely communication with both carriers and brokers, ensuring smooth operations and transparency throughout the process.",
+      "icon": "MessageSquare"
+    },
+    {
+      "number": 4,
+      "title": "Paperwork, handled effortlessly",
+      "description": "Let us take care of all the documentation and paperwork. Our team handles everything efficiently, so you can focus on what matters most - your business.",
+      "icon": "FileText"
+    },
+    {
+      "number": 5,
+      "title": "Premium Pay Per Mile",
+      "description": "We negotiate the best rates for you. Our premium pay-per-mile structure ensures you get maximum value for every mile your fleet travels.",
+      "icon": "DollarSign"
+    },
+    {
+      "number": 6,
+      "title": "AFTER HOURS SUPPORT",
+      "description": "Logistics never sleeps, and neither do we. Our 24/7 after-hours support ensures you always have someone to help, whenever you need it.",
+      "icon": "Headphones"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need to sign a contract?",
+      "answer": [
+        "No, we don't require any contracts at start. We believe in earning your trust through quality service, not binding agreements.",
+        "✓ You can start or stop our services at any time",
+        "✓ No long-term commitments required",
+        "✓ Flexible service terms that work for your business"
+      ]
+    },
+    {
+      "question": "What is included in the 3-day free trial?",
+      "answer": [
+        "Our 3-day free trial includes full access to all our dispatch services. You'll experience our premium communication, load matching, paperwork handling, and after-hours support.",
+        "✓ Full access to all dispatch services",
+        "✓ Premium communication and load matching",
+        "✓ Paperwork handling and after-hours support",
+        "✓ No credit card required"
+      ]
+    },
+    {
+      "question": "How quickly can you match loads for my fleet?",
+      "answer": [
+        "We move faster than fast. Our dispatchers can match better loads within 1 minute after they're posted. With expertise in all major trucking industry software and TMS systems, we ensure your fleet stays operational and profitable."
+      ]
+    },
+    {
+      "question": "What types of trucks do you dispatch for?",
+      "answer": [
+        "We provide dispatch services for all truck types:",
+        "✓ Flatbed/Step Deck",
+        "✓ Dry Van",
+        "✓ Reefer",
+        "✓ Hotshots/Box Trucks"
+      ]
+    }
+  ],
+  "bannerPanels": [
+    {
+      "label": "START EARNING NOW",
+      "headline": "A Better MC Partnership for Owner-Operators",
+      "buttonText": "LEARN MORE",
+      "buttonHref": "#contact",
+      "imageUrl": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&q=80",
+      "buttonStyle": "blue"
+    },
+    {
+      "label": "CARRIER SERVICES",
+      "headline": "COUNT ON US.",
+      "buttonText": "FIND YOUR SOLUTION",
+      "buttonHref": "#services",
+      "imageUrl": "https://images.unsplash.com/photo-1601581875462-f2cb8c52e132?w=800&q=80",
+      "buttonStyle": "white"
+    },
+    {
+      "label": "BUSINESS SETUP",
+      "headline": "Start Your Trucking LLC the Right Way",
+      "buttonText": "GET STARTED",
+      "buttonHref": "#contact",
+      "imageUrl": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80",
+      "buttonStyle": "blue"
+    }
+  ],
+  "workSmart": {
+    "title": "WORK SMART",
+    "description": "A better load is moved with-in 60 seconds of getting posted, we move faster than that, With expertise in all major trucking industry software, from TMS systems to ELDs, our dispatchers are highly proficient and efficient. We specialize in facilitating seamless communication between brokers and carriers. Our dedicated legal team provides comprehensive support for any issues or challenges that may arise.",
+    "buttonText": "CONTACT US",
+    "buttonHref": "#contact",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&q=80"
+  },
+  "footer": {
+    "logo": "/pacelogono.png",
+    "company_name": "PACE LINK LOGISTICS",
+    "address": "30 N Gould St Ste R\nSheridan, WY 82801",
+    "sitemap": [
+      { "label": "Home", "href": "#" },
+      { "label": "Carrier Services", "href": "#services" },
+      { "label": "MC Leasing Services", "href": "#mc-leasing" },
+      { "label": "Business Setup", "href": "#business-setup" },
+      { "label": "IT & Digital Services", "href": "#it-services" },
+      { "label": "About", "href": "#about" },
+      { "label": "Contact Us", "href": "#contact" }
+    ],
+    "copyright": "© 2021 PACE LINK LOGISTICS. All rights reserved.",
+    "subscribe_title": "SUBSCRIBE",
+    "subscribe_description": "Don't miss PACE LINK LOGISTICS latest news and events. Subscribe to our newsletter channel and be informed",
+    "subscribe_button": "SUBSCRIBE",
+    "social_links": [
+      { "icon": "Facebook", "href": "https://facebook.com" },
+      { "icon": "Twitter", "href": "https://twitter.com" },
+      { "icon": "LinkedIn", "href": "https://linkedin.com" },
+      { "icon": "Instagram", "href": "https://instagram.com" },
+      { "icon": "YouTube", "href": "https://youtube.com" }
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Contact us for a free consultation",
+    "label": "COUNT ON US",
+    "headline": "UPLOAD YOUR DOCUMENTS",
+    "description": "Let us elevate your growth with our expert dispatch services.",
+    "questions": "Do want a customized dispatch tailored to your way work? Do you want to outsource your dispatch and focus more on strategic activities? Is it important to you to increase your gross revenue and reduce your dispatch cost?",
+    "cta_text": "Fill in the form NOW!",
+    "fields": ["name", "email", "phone", "message"],
+    "cta_button": "Get a Quote",
+    "cta_button_href": "#contact"
+  },
+  "itServices": {
+    "label": "IT & DIGITAL SOLUTIONS",
+    "title": "IT & Digital Solutions for Modern Businesses",
+    "description": [
+      "We provide professional IT and digital services to businesses of all types, from startups to established companies. Our solutions are designed to improve efficiency, strengthen digital presence, and support day-to-day operations through reliable and scalable technology.",
+      "Our services are industry-agnostic and tailored to each client's needs, whether the goal is to build a strong online presence, improve internal systems, or maintain dependable technical infrastructure."
+    ],
+    "categories": [
+      {
+        "icon": "Globe",
+        "title": "Web Development",
+        "services": [
+          "Custom website design & development",
+          "Business websites for any industry",
+          "Mobile-friendly & responsive layouts",
+          "Performance optimization & clean structure",
+          "Basic SEO-ready setup",
+          "Ongoing maintenance & updates"
+        ]
+      },
+      {
+        "icon": "Smartphone",
+        "title": "Mobile App Development",
+        "services": [
+          "iOS & Android app development",
+          "Cross-platform mobile solutions",
+          "App design & user experience",
+          "App store optimization",
+          "Push notifications & analytics",
+          "Regular updates & maintenance"
+        ]
+      },
+      {
+        "icon": "Cloud",
+        "title": "Cloud Services",
+        "services": [
+          "Business email & domain setup",
+          "Cloud infrastructure & hosting",
+          "Cloud tools & workflow systems",
+          "Data backup & disaster recovery",
+          "Scalable cloud solutions",
+          "Security & compliance management"
+        ]
+      },
+      {
+        "icon": "BarChart3",
+        "title": "Data Analytics",
+        "services": [
+          "Business intelligence & reporting",
+          "Data visualization dashboards",
+          "Predictive analytics solutions",
+          "Data organization & management",
+          "Performance metrics tracking",
+          "Custom analytics solutions"
+        ]
+      },
+      {
+        "icon": "Server",
+        "title": "Infrastructure & Support",
+        "services": [
+          "Internal system support & troubleshooting",
+          "Network setup & management",
+          "Server configuration & maintenance",
+          "Security best practices implementation",
+          "24/7 technical support",
+          "System monitoring & optimization"
+        ]
+      },
+      {
+        "icon": "Shield",
+        "title": "Security & Compliance",
+        "services": [
+          "Data organization & security best practices",
+          "SSL certificates & encryption",
+          "Security audits & assessments",
+          "Compliance management (GDPR, HIPAA, etc.)",
+          "Firewall & threat protection",
+          "Security training & documentation"
+        ]
+      }
+    ],
+    "cta_button": "Get Started Today",
+    "cta_button_href": "#contact",
+    "cta_text": "Ready to transform your business with cutting-edge technology?"
+  },
+  "referralPlan": {
+    "label": "EARN MORE",
+    "title": "Earn Extra with Our Referral Program",
+    "description": "Refer a driver or fleet owner and earn generous commissions. It's easy, rewarding, and helps grow our community of professional partners.",
+    "features": [
+      {
+        "icon": "Gift",
+        "title": "Generous Commissions",
+        "description": "Earn competitive rewards for every successful referral"
+      },
+      {
+        "icon": "Users",
+        "title": "Easy Process",
+        "description": "Simple referral process with quick payouts"
+      },
+      {
+        "icon": "DollarSign",
+        "title": "Unlimited Earnings",
+        "description": "No cap on how much you can earn through referrals"
+      }
+    ],
+    "cta_button": "Join Our Referral Program",
+    "cta_button_href": "#referral-modal"
+  },
+  "mcPartnership": {
+    "label": "START EARNING NOW",
+    "title": "A Better MC Partnership for Owner-Operators",
+    "description": [
+      "We provide more than just an MC—we provide a structured, professional environment for owner-operators who want stability and growth.",
+      "Our lease-on program includes dispatch coordination, operational support, and a carrier focused on compliance and long-term success. We carefully work with drivers who value professionalism and consistency."
+    ],
+    "features": [
+      {
+        "icon": "Shield",
+        "title": "Structured Environment",
+        "description": "Professional setting for stability and growth"
+      },
+      {
+        "icon": "Users",
+        "title": "Operational Support",
+        "description": "Dispatch coordination and comprehensive assistance"
+      },
+      {
+        "icon": "TrendingUp",
+        "title": "Long-term Success",
+        "description": "Focus on compliance and sustainable growth"
+      }
+    ]
+  },
+  "businessSetup": {
+    "label": "BUSINESS SETUP",
+    "title": "Start Your Trucking LLC the Right Way",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Initial Consultation",
+        "description": "We help drivers set up their trucking LLC from start to finish — without confusion or wasted time.",
+        "icon": "FileText"
+      },
+      {
+        "number": 2,
+        "title": "Business Setup Process",
+        "description": "Our team assists you throughout the business setup process so you can focus on becoming operational.",
+        "icon": "Briefcase"
+      },
+      {
+        "number": 3,
+        "title": "Customized Guidance",
+        "description": "Whether you're starting fresh or restructuring, we provide guidance designed for trucking businesses.",
+        "icon": "CheckCircle"
+      },
+      {
+        "number": 4,
+        "title": "Launch with Confidence",
+        "description": "Start your journey as an owner-operator with confidence.",
+        "icon": "Rocket"
+      }
+    ],
+    "cta_text": "Ready to start your journey? Let's get your trucking business up and running.",
+    "cta_button": "Begin Setup Process",
+    "cta_button_href": "#contact"
+  },
+  "testimonials": {
+    "title": "What Our Clients Say",
+    "testimonials": [
+      {
+        "name": "John Martinez",
+        "role": "Owner-Operator",
+        "headline": "This is one of the best dispatch services for trucking businesses",
+        "content": "PACE LINK transformed our dispatch operations. Their communication is top-notch and we've seen a 30% increase in efficiency. The no-contract approach gave us the flexibility we needed.",
+        "rating": 5,
+        "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=faces"
+      },
+      {
+        "name": "Sarah Chen",
+        "role": "Fleet Manager",
+        "headline": "Game-changing dispatch service with exceptional support",
+        "content": "The 3-day free trial was a game-changer. We immediately saw the value and signed up. Their dispatchers are professional, responsive, and truly understand our business needs.",
+        "rating": 5,
+        "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=faces"
+      },
+      {
+        "name": "Michael Rodriguez",
+        "role": "Operations Director",
+        "headline": "Best dispatch service we've worked with",
+        "content": "Best dispatch service we've worked with. The after-hours support is incredible - they're always available when we need them. Our drivers appreciate the quality communication.",
+        "rating": 5,
+        "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=faces"
+      },
+      {
+        "name": "Emily Thompson",
+        "role": "Owner",
+        "headline": "Seamless business setup and operational excellence",
+        "content": "Setting up our trucking LLC through PACE LINK was seamless. Their team guided us through every step, and we were operational faster than we expected. Highly recommend!",
+        "rating": 5,
+        "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=faces"
+      },
+      {
+        "name": "David Kim",
+        "role": "Fleet Owner",
+        "headline": "Premium pay structure that maximizes revenue",
+        "content": "The premium pay per mile structure has significantly improved our revenue. Their expertise in negotiating rates is unmatched. We're very satisfied with the service.",
+        "rating": 5,
+        "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&h=100&fit=crop&crop=faces"
+      },
+      {
+        "name": "Lisa Anderson",
+        "role": "Operations Manager",
+        "headline": "Professional IT services that modernized our business",
+        "content": "PACE LINK's IT services helped us modernize our business. They built our website and set up our cloud infrastructure. Professional, reliable, and affordable.",
+        "rating": 5,
+        "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=faces"
+      }
+    ]
+  }
+}

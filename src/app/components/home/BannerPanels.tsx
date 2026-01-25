@@ -1,16 +1,21 @@
 'use client';
 
+import { motion } from 'framer-motion';
+import content from '@/data/content.json';
+import { fadeInUp, imageVariants, cardHoverVariants } from '@/app/utils/animations';
+
 interface PanelProps {
   label: string;
   headline: string;
   buttonText: string;
+  buttonHref: string;
   imageUrl: string;
   buttonStyle: 'blue' | 'white';
 }
 
-const Panel = ({ label, headline, buttonText, imageUrl, buttonStyle }: PanelProps) => {
+const Panel = ({ label, headline, buttonText, buttonHref, imageUrl, buttonStyle }: PanelProps) => {
   return (
-    <div className="relative flex-1 overflow-hidden group min-h-[450px] flex">
+    <motion.div className="relative flex-1 overflow-hidden group min-h-[450px] flex" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
       {/* Background Image */}
       <div 
         className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
@@ -21,61 +26,49 @@ const Panel = ({ label, headline, buttonText, imageUrl, buttonStyle }: PanelProp
       </div>
 
       {/* Content - Consistent vertical alignment across all panels */}
-      <div className="relative z-10 w-full flex flex-col justify-center items-center p-8 text-center" style={{ minHeight: '450px' }}>
+      <motion.div className="relative z-10 w-full flex flex-col justify-center items-center p-8 text-center" style={{ minHeight: '450px' }} initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
         <div className="flex flex-col items-center justify-center space-y-6">
           {/* Label - Fixed spacing */}
-          <p className="typography-small text-white uppercase tracking-wider">
+          <motion.p className="typography-small text-white uppercase tracking-wider" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
             {label}
-          </p>
+          </motion.p>
 
           {/* Headline - Fixed spacing, consistent line height */}
-          <h2 className="typography-h2 text-white uppercase leading-tight px-4 max-w-md">
+          <motion.h2 className="typography-h2 text-white uppercase leading-tight px-4 max-w-md" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
             {headline}
-          </h2>
+          </motion.h2>
 
           {/* CTA Button - Fixed position, all buttons align at same height */}
-          <div className="pt-2">
-            <button 
+          <motion.div className="pt-2" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
+            <motion.a 
+              href={buttonHref}
               className={buttonStyle === 'blue' ? 'btn-primary uppercase tracking-wide' : 'btn-white uppercase tracking-wide'}
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
             >
               {buttonText}
-            </button>
-          </div>
+            </motion.a>
+          </motion.div>
         </div>
-      </div>
-    </div>
+      </motion.div>
+    </motion.div>
   );
 };
 
 export default function BannerPanels() {
   return (
-    <div className="relative w-full flex flex-col lg:flex-row">
-      {/* Panel 1: Start Earning Now */}
-      <Panel
-        label="START EARNING NOW"
-        headline="A Better MC Partnership for Owner-Operators"
-        buttonText="LEARN MORE"
-        imageUrl="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&q=80"
-        buttonStyle="blue"
-      />
-
-      {/* Panel 2: Carrier Services */}
-      <Panel
-        label="CARRIER SERVICES"
-        headline="COUNT ON US."
-        buttonText="FIND YOUR SOLUTION"
-        imageUrl="https://images.unsplash.com/photo-1601581875462-f2cb8c52e132?w=800&q=80"
-        buttonStyle="white"
-      />
-
-      {/* Panel 3: Business Setup */}
-      <Panel
-        label="BUSINESS SETUP"
-        headline="Start Your Trucking LLC the Right Way"
-        buttonText="GET STARTED"
-        imageUrl="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80"
-        buttonStyle="blue"
-      />
-    </div>
+    <motion.div className="relative w-full flex flex-col lg:flex-row" initial="hidden" whileInView="visible" viewport={{ once: true }}>
+      {content.bannerPanels.map((panel, index) => (
+        <Panel
+          key={index}
+          label={panel.label}
+          headline={panel.headline}
+          buttonText={panel.buttonText}
+          buttonHref={panel.buttonHref}
+          imageUrl={panel.imageUrl}
+          buttonStyle={panel.buttonStyle as 'blue' | 'white'}
+        />
+      ))}
+    </motion.div>
   );
 }

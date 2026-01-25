@@ -6,6 +6,7 @@ import Features from "./components/home/Features";
 import WorkSmart from "./components/home/WorkSmart";
 import BannerPanels from "./components/home/BannerPanels";
 import MCPartnership from "./components/home/MCPartnership";
+import ReferralPlan from "./components/home/ReferralPlan";
 import BusinessSetup from "./components/home/BusinessSetup";
 import ITServices from "./components/home/ITServices";
 import ContactForm from "./components/home/ContactForm";
@@ -23,6 +24,7 @@ export default function Home() {
         <WorkSmart />
         <BannerPanels />
         <MCPartnership />
+        <ReferralPlan />
         <BusinessSetup />
         <ITServices />
         <ContactForm />

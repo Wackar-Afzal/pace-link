@@ -51,9 +51,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://www.pacelinklogistics.com",
+    url: "https://pacelinkdispatch.com",
     siteName: "PACE LINK LOGISTICS",
-    title: "PACE LINK LOGISTICS - Your Virtual Driving Assistant | Expert Dispatch Services",
+    title: "PACE LINK dispatch - Your Virtual Driving Assistant | Expert Dispatch Services",
     description: "Not just another dispatch company. We specialize in best communication and comprehensive dispatching services to maximize fleet uptime. No contract needed, 3-day free trial, premium pay per mile. Time is money, we save you both.",
     images: [
       {

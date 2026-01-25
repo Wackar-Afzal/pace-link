@@ -1,6 +1,9 @@
 'use client';
 
+import { motion } from 'framer-motion';
 import SectionHeader from '../shared/SectionHeader';
+import content from '@/data/content.json';
+import { fadeInUp, containerVariants, itemVariants } from '@/app/utils/animations';
 
 interface ServiceCardProps {
   title: string;
@@ -10,9 +13,12 @@ interface ServiceCardProps {
 
 const ServiceCard = ({ title, image, delay = 0 }: ServiceCardProps) => {
   return (
-    <div 
+    <motion.div 
       className="w-full sm:w-1/2 lg:w-1/4 px-2 mb-6 group"
-      style={{ animationDelay: `${delay}ms` }}
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6, delay: delay / 1000 }}
     >
       <a href="#" className="block relative overflow-hidden rounded-lg cursor-pointer">
         {/* Image Container */}
@@ -59,44 +65,27 @@ const ServiceCard = ({ title, image, delay = 0 }: ServiceCardProps) => {
           </div>
         </div>
       </a>
-    </div>
-  );
-};
+      </motion.div>
+    );
+  };
 
 export default function Services() {
-  // Service cards
-  const services = [
-    {
-      title: "FLATBED / STEP DECK",
-      image: "https://houseofdispatch.com/wp-content/uploads/2022/07/House-of-dispatch-flatbed-stepdeck-384x288.jpg"
-    },
-    {
-      title: "DRY VAN",
-      image: "https://houseofdispatch.com/wp-content/uploads/2018/07/service3.jpg"
-    },
-    {
-      title: "REEFER",
-      image: "https://houseofdispatch.com/wp-content/uploads/2022/07/House-of-dispatch-Reefers-384x288.jpg"
-    },
-    {
-      title: "BOX TRUCK",
-      image: "https://houseofdispatch.com/wp-content/uploads/2022/07/House-of-dispatch-Box-trucks-384x288.jpg"
-    }
-  ];
+  // Service cards from content.json
+  const services = content.services;
 
   return (
     <section id="services" className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header Section */}
-        <div className="mb-12">
+        <motion.div className="mb-12" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
           <SectionHeader label="CARRIER SERVICES" />
           
           {/* Main Headline */}
-          <h1 className="typography-h1 text-heading-primary mb-0">
+          <motion.h1 className="typography-h1 text-heading-primary mb-0" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
             You have a need, we have the{' '}
             <span style={{ color: '#007de1' }}>SOLUTION</span>
-          </h1>
-        </div>
+          </motion.h1>
+        </motion.div>
 
         {/* Service Cards Grid */}
         <div className="flex flex-wrap -mx-2 mb-12">
@@ -111,8 +100,8 @@ export default function Services() {
         </div>
 
         {/* Bottom Text */}
-        <div className="text-center mt-12">
-          <p className="typography-body-lg text-gray-600">
+        <motion.div className="text-center mt-12" initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ duration: 0.8, delay: 0.3 }}>
+          <motion.p className="typography-body-lg text-gray-600" variants={fadeInUp} initial="hidden" whileInView="visible" viewport={{ once: true }}>
             Our range of services are available through{' '}
             <span className="border-b-2 pb-1" style={{ color: '#007de1', borderBottomColor: '#007de1' }}>
               Dispatch
@@ -121,8 +110,8 @@ export default function Services() {
             <span className="border-b-2 pb-1" style={{ color: '#ff1932', borderBottomColor: '#ff1932' }}>
               After-Hours Dispatch
             </span>
-          </p>
-        </div>
+          </motion.p>
+        </motion.div>
       </div>
     </section>
   );
