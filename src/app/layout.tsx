@@ -14,35 +14,75 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.pacelinklogistics.com'), // Update with your actual domain
+  metadataBase: new URL('https://www.pacelinkdispatch.com'),
   title: {
-    default: "PACE LINK LOGISTICS - Your Virtual Driving Assistant | Expert Dispatch Services",
-    template: "%s | PACE LINK LOGISTICS"
+    default: "PACE LINK DISPATCH - Professional Truck Dispatch Services USA | Affordable Dispatch Solutions",
+    template: "%s | PACE LINK DISPATCH"
   },
-  description: "PACE LINK LOGISTICS specializes in best communication and comprehensive dispatching services designed to maximize fleet uptime. No contract needed, 3-day free trial. Premium pay per mile, quality communication, and after-hours support. Time is money, we save you both.",
+  description: "PACE LINK DISPATCH provides professional truck dispatch services for all types of major trucks across the USA. Affordable pricing, premium rates, expert negotiations, and comprehensive IT services. Fast load matching, 24/7 support, and flexible terms with no long-term contracts.",
   keywords: [
-    "Logistics Company",
-    "Dispatch Services",
-    "Fleet Management",
-    "Trucking Dispatch",
-    "Load Dispatching",
-    "Fleet Uptime",
-    "TMS Systems",
-    "ELD Services",
-    "Carrier Communication",
-    "Broker Communication",
-    "Transportation Dispatch",
-    "Freight Dispatch",
-    "Truck Dispatch Services",
-    "No Contract Dispatch",
-    "Premium Pay Per Mile",
-    "After Hours Support",
-    "Virtual Driving Assistant",
-    "Fleet Operations"
+    "truck dispatch services",
+    "Top 5 best dispatch companies",
+    "best dispatch company",
+    "US based dispatch",
+    "Best hotshot dispatch" ,
+    "best flatbed dispatch",
+    "best box truck dispatch companies",
+    "best dry van dispatch services",
+    "best reefer dispatch services",
+
+    "dispatch company USA",
+    "professional truck dispatcher",
+    "freight dispatch services",
+    "load matching services",
+    "trucking dispatch",
+    "carrier dispatch",
+    "fleet dispatch",
+    "semi truck dispatch",
+    "OTR dispatch",
+    "expedited dispatch",
+    "local dispatch services",
+    "affordable dispatch",
+    "premium dispatch rates",
+    "independent dispatch",
+    "dispatch broker",
+    "freight broker dispatch",
+    "truck load dispatch",
+    "quick load matching",
+    "dispatch negotiations",
+    "TMS dispatch",
+    "ELD dispatch support",
+    "paperless dispatch",
+    "24/7 dispatch support",
+    "dispatch company near me",
+    "USA truck dispatch",
+    "interstate dispatch",
+    "regional dispatch",
+    "team dispatch",
+    "solo driver dispatch",
+    "owner operator dispatch",
+    "dispatch services cheap",
+    "low cost dispatch",
+    "best dispatch company",
+    "reliable dispatch",
+    "experienced dispatcher",
+    "quick load assignments",
+    "dispatch communication",
+    "carrier support services",
+    "dispatch IT services",
+    "logistics dispatch",
+    "transportation dispatch",
+    "flatbed dispatch",
+    "reefer dispatch",
+    "tanker dispatch",
+    "specialized truck dispatch",
+    "cross country dispatch",
+    "dispatch rate negotiation",
+    "dispatch customer service"
   ],
-  authors: [{ name: "PACE LINK LOGISTICS" }],
-  creator: "PACE LINK LOGISTICS",
-  publisher: "PACE LINK LOGISTICS",
+  authors: [{ name: "PACE LINK DISPATCH" }],
+  creator: "PACE LINK DISPATCH",
+  publisher: "PACE LINK DISPATCH",
   formatDetection: {
     email: false,
     address: false,
@@ -51,25 +91,25 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://pacelinkdispatch.com",
-    siteName: "PACE LINK LOGISTICS",
-    title: "PACE LINK dispatch - Your Virtual Driving Assistant | Expert Dispatch Services",
-    description: "Not just another dispatch company. We specialize in best communication and comprehensive dispatching services to maximize fleet uptime. No contract needed, 3-day free trial, premium pay per mile. Time is money, we save you both.",
+    url: "https://www.pacelinkdispatch.com",
+    siteName: "PACE LINK DISPATCH",
+    title: "PACE LINK DISPATCH - Professional Truck Dispatch Services USA",
+    description: "Expert truck dispatch services for all types of major trucks. Affordable pricing, premium rates, competitive negotiations, and comprehensive IT services included. No long-term contracts required.",
     images: [
       {
-        url: "/og-image.jpg", // Add your OG image
+        url: "https://www.pacelinkdispatch.com/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "PACE LINK LOGISTICS - Your Virtual Driving Assistant",
+        alt: "PACE LINK DISPATCH - Professional Truck Dispatch Services",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "PACE LINK LOGISTICS - Your Virtual Driving Assistant",
-    description: "Expert dispatch services with no contract needed. 3-day free trial, premium pay per mile, quality communication, and after-hours support. We move faster than fast - better loads matched within 1 minute.",
-    images: ["/twitter-image.jpg"], // Add your Twitter image
-    creator: "@pacelinklogistics", // Update with your Twitter handle
+    title: "PACE LINK DISPATCH - Truck Dispatch Services USA",
+    description: "Professional truck dispatch with affordable rates and premium service. Fast load matching, expert negotiations, 24/7 support, and IT services included.",
+    images: ["https://www.pacelinkdispatch.com/twitter-image.jpg"],
+    creator: "@pacelinkdispatch",
   },
   robots: {
     index: true,
@@ -83,12 +123,10 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    google: "your-google-verification-code", // Add your Google verification code
-    // yandex: "your-yandex-verification-code",
-    // bing: "your-bing-verification-code",
+    google: "your-google-verification-code",
   },
   alternates: {
-    canonical: "https://www.pacelinklogistics.com",
+    canonical: "https://www.pacelinkdispatch.com",
   },
 };
 
@@ -100,12 +138,12 @@ export default function RootLayout({
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "PACE LINK LOGISTICS",
-    alternateName: "Pace Link",
-    description: "Your Virtual Driving Assistant. We specialize in best communication and comprehensive dispatching services designed to maximize fleet uptime, ensuring your vehicles remain operational and deliver efficient, reliable service.",
-    url: "https://www.pacelinklogistics.com",
-    logo: "https://www.pacelinklogistics.com/logo.png",
-    slogan: "Time is money, we save you both",
+    name: "PACE LINK DISPATCH",
+    alternateName: "Pace Link Dispatch",
+    description: "Professional truck dispatch services for all types of major trucks across the USA. Offering affordable pricing, premium rates, expert negotiation services, and comprehensive IT support.",
+    url: "https://www.pacelinkdispatch.com",
+    logo: "https://www.pacelinkdispatch.com/logo.png",
+    slogan: "Expert Dispatch Services with Affordable Rates & Premium Service",
     areaServed: {
       "@type": "Country",
       name: "United States"
@@ -113,9 +151,9 @@ export default function RootLayout({
     contactPoint: [
       {
         "@type": "ContactPoint",
-        telephone: "+1-XXX-XXX-XXXX", // Update with actual phone number
+        telephone: "+1-XXX-XXX-XXXX",
         contactType: "Customer Service",
-        email: "info@pacelinklogistics.com", // Update with actual email
+        email: "info@pacelinkdispatch.com",
         availableLanguage: ["English"],
         hoursAvailable: {
           "@type": "OpeningHoursSpecification",
@@ -141,35 +179,42 @@ export default function RootLayout({
     offers: [
       {
         "@type": "Offer",
-        name: "3-Day Free Trial",
-        description: "No contract needed. Try our dispatch services for 3 days free.",
-        price: "0",
+        name: "Professional Truck Dispatch Services",
+        description: "Affordable truck dispatch services for all types of major trucks. Fast load matching, premium rates, expert negotiations, and 24/7 support included.",
+        price: "Contact for rates",
+        priceCurrency: "USD"
+      },
+      {
+        "@type": "Offer",
+        name: "IT Support Services",
+        description: "Comprehensive IT services for dispatch operations including TMS, ELD support, and logistics technology.",
+        price: "Contact for rates",
         priceCurrency: "USD"
       }
     ],
     sameAs: [
-      "https://www.facebook.com/pacelinklogistics",
-      "https://www.twitter.com/pacelinklogistics",
-      "https://www.linkedin.com/company/pacelinklogistics",
-      "https://www.youtube.com/@pacelinklogistics"
+      "https://www.facebook.com/pacelinkdispatch",
+      "https://www.twitter.com/pacelinkdispatch",
+      "https://www.linkedin.com/company/pacelinkdispatch",
+      "https://www.youtube.com/@pacelinkdispatch"
     ]
   };
 
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    serviceType: "Fleet Dispatch and Logistics Services",
+    serviceType: "Truck Dispatch and Logistics Services",
     provider: {
       "@type": "Organization",
-      name: "PACE LINK LOGISTICS"
+      name: "PACE LINK DISPATCH"
     },
-    description: "Comprehensive dispatching services including load matching, fleet management, TMS integration, ELD services, carrier-broker communication, and legal support. Premium pay per mile, quality communication, paperwork handling, and 24/7 after-hours support.",
+    description: "Comprehensive truck dispatch services for all types of major trucks including semi trucks, flatbed, reefer, tanker, and specialized vehicles. Services include load matching, carrier communication, rate negotiation, TMS integration, ELD support, paperwork handling, and 24/7 customer service.",
     areaServed: "United States",
     offers: {
       "@type": "Offer",
-      name: "Dispatch Services",
-      description: "Expert dispatch services with no contract needed, 3-day free trial, and premium pay per mile rates.",
-      price: "0",
+      name: "Professional Truck Dispatch Services",
+      description: "Expert dispatch services with affordable pricing, premium rates, expert negotiations, flexible terms, and no long-term contracts required.",
+      price: "Contact for pricing",
       priceCurrency: "USD",
       availability: "https://schema.org/InStock"
     }
@@ -178,17 +223,51 @@ export default function RootLayout({
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "PACE LINK LOGISTICS",
-    url: "https://www.pacelinklogistics.com",
-    description: "Your Virtual Driving Assistant - Expert dispatch services for fleet management",
+    name: "PACE LINK DISPATCH",
+    url: "https://www.pacelinkdispatch.com",
+    description: "Professional truck dispatch services for all types of major trucks across the USA with affordable rates, premium service, and comprehensive IT support",
     potentialAction: {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: "https://www.pacelinklogistics.com/search?q={search_term_string}"
+        urlTemplate: "https://www.pacelinkdispatch.com/search?q={search_term_string}"
       },
       "query-input": "required name=search_term_string"
     }
+  };
+
+  const localBusinessSchema = {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    name: "PACE LINK DISPATCH",
+    image: "https://www.pacelinkdispatch.com/logo.png",
+    description: "Professional truck dispatch services for all major trucks across the USA with affordable rates and premium service.",
+    telephone: "+1-XXX-XXX-XXXX",
+    email: "info@pacelinkdispatch.com",
+    url: "https://www.pacelinkdispatch.com",
+    areaServed: {
+      "@type": "Country",
+      name: "United States"
+    },
+    priceRange: "$$",
+    sameAs: [
+      "https://www.facebook.com/pacelinkdispatch",
+      "https://www.twitter.com/pacelinkdispatch",
+      "https://www.linkedin.com/company/pacelinkdispatch"
+    ]
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://www.pacelinkdispatch.com"
+      }
+    ]
   };
 
   return (
@@ -210,6 +289,16 @@ export default function RootLayout({
           id="website-schema"
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        />
+        <Script
+          id="local-business-schema"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+        />
+        <Script
+          id="breadcrumb-schema"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
         />
         {children}
       </body>
