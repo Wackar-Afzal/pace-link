@@ -56,6 +56,18 @@ export default function Footer() {
                 />
               </Link>
             </motion.div>
+            <div className='mb-4 flex flex-col gap-4'>
+              <h2 className='typography-h4 text-white font-bold'>
+                powered by 
+              </h2>
+                 <div className='flex gap-4 mb-6 flex-wrap'>
+            <img src="./DAT LOGO.png" alt="Logo dat" className="h-8" />
+            <img src="./KOF LOGO.jpg" alt="Logo dat" className="h-8" />
+            <img src="./TQL LOGO.jpg" alt="Logo dat" className="h-8" />
+            <img src="./SCHNIDER LOGO.jpg" alt="Logo dat" className="h-8" />
+          </div>
+            </div>
+          
 
           
 
@@ -97,6 +109,7 @@ export default function Footer() {
             </motion.div>
 
           </motion.div>
+         
 
           {/* Middle Section - Sitemap */}
           <motion.div variants={itemVariants}>
