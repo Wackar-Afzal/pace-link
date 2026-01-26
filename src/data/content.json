@@ -150,7 +150,7 @@
   "footer": {
     "logo": "/pacelogono.png",
     "company_name": "PACE LINK LOGISTICS",
-    "address": "30 N Gould St Ste R\nSheridan, WY 82801",
+    "address": "",
     "sitemap": [
       { "label": "Home", "href": "#" },
       { "label": "Carrier Services", "href": "#services" },
