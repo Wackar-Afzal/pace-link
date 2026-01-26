@@ -97,7 +97,7 @@ export const metadata: Metadata = {
     description: "Expert truck dispatch services for all types of major trucks. Affordable pricing, premium rates, competitive negotiations, and comprehensive IT services included. No long-term contracts required.",
     images: [
       {
-        url: "https://www.pacelinkdispatch.com/og-image.jpg",
+        url: "https://pacelinkdispatch.com/logo.png",
         width: 1200,
         height: 630,
         alt: "PACE LINK DISPATCH - Professional Truck Dispatch Services",
@@ -108,7 +108,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "PACE LINK DISPATCH - Truck Dispatch Services USA",
     description: "Professional truck dispatch with affordable rates and premium service. Fast load matching, expert negotiations, 24/7 support, and IT services included.",
-    images: ["https://www.pacelinkdispatch.com/twitter-image.jpg"],
+    images: ["https://www.pacelinkdispatch.com/logo.png"],
     creator: "@pacelinkdispatch",
   },
   robots: {

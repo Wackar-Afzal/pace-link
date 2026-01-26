@@ -68,7 +68,7 @@ export default function Header() {
   return (
     <motion.header className="fixed top-3 z-50 w-full" initial="hidden" animate="visible" variants={fadeInDown}>
       <div className="mx-auto max-w-7xl px-0 md:px-6 lg:px-8">
-        <motion.div className="h-16 bg-white/90 backdrop-blur-lg rounded-2xl shadow-lg flex items-center justify-between px-0 md:px-6 border border-gray-100" initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
+        <motion.div className="h-16 bg-white/90 backdrop-blur-lg rounded-2xl shadow-lg flex items-center justify-between px-6 md:px-6 border border-gray-100" initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <motion.img
