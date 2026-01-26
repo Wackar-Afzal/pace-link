@@ -9,6 +9,8 @@ import { fadeInDown, itemVariants } from '@/app/utils/animations';
 
 // Logo filename options to try (in order of preference)
 const LOGO_OPTIONS = [
+  '/logo.png',
+  
   '/pacelogono.png',
   '/pace-link-logo.svg',
   '/logo.png',
